@@ -78,7 +78,7 @@ export default function BookSession() {
                 {/* Time slot */}
                 <section className="card p-5 sm:p-6">
                   <h2 className="flex items-center gap-2 text-lg font-semibold"><CalendarCheck size={20} className="text-brand-600" /> Pick a time slot</h2>
-                  <p className="mt-1 text-sm text-slate-500">{tutor.name.split(' ')[0]}'s availability next week.</p>
+                  <p className="mt-1 text-sm text-slate-500">Availability of {tutor.name} next week.</p>
                   <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
                     {WEEK.map((d) => {
                       const daySlots = slots.filter((s) => s.dayKey === d.key)
@@ -297,7 +297,7 @@ function Confirmation({ tutor, course, slot, duration, room, price, credits }) {
       </div>
       <h2 className="mt-5 text-2xl font-extrabold">Demo booking confirmed!</h2>
       <p className="mt-2 text-slate-600">
-        In the real app, {tutor.name.split(' ')[0]} would now be notified. This is a demo, so nobody was contacted and nothing was paid.
+        In the real app, {tutor.name} would now be notified. This is a demo, so nobody was contacted and nothing was paid.
       </p>
       <div className="mt-6 space-y-2 rounded-2xl bg-slate-50 p-5 text-left text-sm">
         <Row label="Course" value={`${course.code} ${course.name}`} />

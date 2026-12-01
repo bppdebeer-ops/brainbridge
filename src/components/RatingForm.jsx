@@ -27,7 +27,7 @@ export default function RatingForm({ session, tutorName, onSubmit }) {
         if (rating) onSubmit(rating, feedback.trim())
       }}
     >
-      <p className="text-sm font-medium">How was your session with {tutorName.split(' ')[0]}?</p>
+      <p className="text-sm font-medium">How was your session with {tutorName}?</p>
       <div className="mt-2">
         <StarRating value={rating} onChange={setRating} size={24} />
       </div>

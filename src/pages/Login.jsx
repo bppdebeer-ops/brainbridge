@@ -49,7 +49,7 @@ export default function Login() {
   }
 
   const demoLogin = () =>
-    finish({ name: 'Alex Jansen', email: 'a.jansen@student.tue.nl', role: 'both', program: 'BSc Applied Mathematics' })
+    finish({ name: 'Demo Student', email: 'demo@student.tue.nl', role: 'both', program: 'BSc Applied Mathematics' })
 
   return (
     <div className="mx-auto grid max-w-6xl gap-10 px-4 py-10 sm:px-6 md:py-16 lg:grid-cols-2">
@@ -103,7 +103,7 @@ export default function Login() {
             <>
               <div>
                 <label className="label" htmlFor="name">Full name</label>
-                <input id="name" className="input" value={form.name} onChange={set('name')} placeholder="e.g. Alex Jansen" />
+                <input id="name" className="input" value={form.name} onChange={set('name')} placeholder="Your name" />
               </div>
               <div>
                 <label className="label" htmlFor="program">Programme</label>
@@ -115,7 +115,7 @@ export default function Login() {
           )}
           <div>
             <label className="label" htmlFor="email">TU/e e-mail</label>
-            <input id="email" type="email" className="input" value={form.email} onChange={set('email')} placeholder="a.jansen@student.tue.nl" />
+            <input id="email" type="email" className="input" value={form.email} onChange={set('email')} placeholder="you@student.tue.nl" />
           </div>
           <div>
             <label className="label" htmlFor="password">Password</label>
@@ -139,7 +139,7 @@ export default function Login() {
           <span className="h-px flex-1 bg-slate-200" /> or <span className="h-px flex-1 bg-slate-200" />
         </div>
         <Button variant="secondary" className="w-full" onClick={demoLogin}>
-          Continue as demo student (Alex, learner & tutor)
+          Continue as demo student (learner & tutor)
         </Button>
       </div>
     </div>

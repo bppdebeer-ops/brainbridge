@@ -31,7 +31,7 @@ export default function Dashboard() {
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
           <p className="text-sm font-semibold text-brand-600">Dashboard</p>
-          <h1 className="mt-1 text-2xl font-extrabold sm:text-3xl">Hi {user.name.split(' ')[0]} 👋</h1>
+          <h1 className="mt-1 text-2xl font-extrabold sm:text-3xl">Welcome, {user.name}</h1>
           <p className="mt-1 text-slate-600">{user.program} · <span className="text-slate-400">sessions, earnings and ratings below are demo data</span></p>
         </div>
         {isLearner && isTutor && (
@@ -233,7 +233,7 @@ function TutorView() {
           {upcoming.map((s) => (
             <SessionCard
               key={s.id} person={s.learnerName}
-              initials={s.learnerName.split(' ').map((p) => p[0]).filter((c) => c === c.toUpperCase()).slice(0, 2).join('')}
+              initials={s.learnerName.split(' ')[1]}
               color="bg-slate-400"
               courseCode={s.courseCode} date={s.date} time={s.time} duration={s.duration} roomId={s.roomId}
               right={<span className="font-semibold text-emerald-600">+{euro(s.duration * rate)}</span>}
