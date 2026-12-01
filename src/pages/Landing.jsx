@@ -2,11 +2,9 @@ import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import {
   ArrowRight, Award, BookOpen, Building2, CalendarCheck, Coins, GraduationCap, HeartHandshake,
-  MapPin, Search, Smile, TrendingUp, Users, Wallet,
+  MapPin, Search, Smile, Star, TrendingUp, Users, Wallet,
 } from 'lucide-react'
 import { Button } from '../components/ui'
-import StarRating from '../components/StarRating'
-import { STUDY_PARTNERS, TUTORS, euro } from '../data/mockData'
 
 const STEPS = [
   { icon: Search, title: 'Search your course', text: 'Type a course code or a course name, like "Calculus", and see which students can help.' },
@@ -79,41 +77,36 @@ export default function Landing() {
             </form>
             <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-brand-100">
               <Button to="/login?mode=signup" variant="accent" size="sm">Try as a tutor</Button>
-              <span>Demo with fictional example profiles</span>
+              <span>Interactive demo, no account needed</span>
             </div>
           </div>
 
           {/* Hero visual: mini match preview */}
           <div className="relative mx-auto w-full max-w-md">
             <div className="rotate-1 rounded-3xl bg-white p-5 text-slate-800 shadow-2xl">
-              <div className="flex items-center justify-between">
-                <p className="text-sm font-semibold text-slate-500">Example matches</p>
-                <span className="rounded-lg bg-brand-50 px-2 py-0.5 font-mono text-sm font-bold text-brand-700">Calculus</span>
-              </div>
+              <p className="text-sm font-semibold text-slate-500">For every tutor you can see</p>
               <div className="mt-4 space-y-3">
-                {TUTORS.filter((t) => t.courses.some((c) => c.code === '2WBB0')).slice(0, 3).map((t) => (
-                  <div key={t.id} className="flex items-center gap-3 rounded-2xl border border-slate-100 p-3">
-                    <div className={`${t.color} flex h-10 w-10 items-center justify-center rounded-full text-sm font-bold text-white`}>{t.initials}</div>
-                    <div className="flex-1">
-                      <p className="text-sm font-semibold">{t.name}</p>
-                      <div className="flex items-center gap-2 text-xs text-slate-500">
-                        <StarRating value={t.rating} size={12} /> {t.rating}
-                      </div>
-                    </div>
-                    <div className="text-right">
-                      <p className="text-xs font-semibold text-emerald-600">Grade {t.courses.find((c) => c.code === '2WBB0').grade}</p>
-                      <p className="text-sm font-bold">{euro(t.rate)}/h</p>
+                {[
+                  { icon: Award, color: 'bg-emerald-50 text-emerald-600', title: 'Their grade for the course', text: 'Only 8.0 or higher can tutor' },
+                  { icon: Star, color: 'bg-accent-100 text-accent-600', title: 'Ratings from earlier learners', text: 'Given after every session' },
+                  { icon: Coins, color: 'bg-brand-50 text-brand-600', title: 'Their hourly rate', text: 'Shown before you book' },
+                  { icon: CalendarCheck, color: 'bg-sky-50 text-sky-600', title: 'When they are available', text: 'Online or on campus' },
+                ].map((f) => (
+                  <div key={f.title} className="flex items-center gap-3 rounded-2xl border border-slate-100 p-3">
+                    <div className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full ${f.color}`}><f.icon size={20} /></div>
+                    <div>
+                      <p className="text-sm font-semibold">{f.title}</p>
+                      <p className="text-xs text-slate-500">{f.text}</p>
                     </div>
                   </div>
                 ))}
               </div>
-              <p className="mt-3 text-center text-[11px] text-slate-400">Fictional example profiles</p>
             </div>
-            <div className="absolute -bottom-14 -left-4 flex -rotate-2 items-center gap-3 rounded-2xl bg-white p-3 pr-5 text-slate-800 shadow-xl sm:-left-10">
+            <div className="absolute -bottom-10 -left-10 hidden -rotate-2 sm:flex items-center gap-3 rounded-2xl bg-white p-3 pr-5 text-slate-800 shadow-xl sm:-left-10">
               <div className="flex h-10 w-10 items-center justify-center rounded-full bg-accent-100 text-accent-600"><Users size={20} /></div>
               <div>
                 <p className="text-sm font-semibold">Find study partners</p>
-                <p className="text-xs text-slate-500">{STUDY_PARTNERS.length} example profiles in the demo</p>
+                <p className="text-xs text-slate-500">Always free</p>
               </div>
             </div>
           </div>
