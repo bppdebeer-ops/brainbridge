@@ -63,7 +63,9 @@ npm run preview   # serve the production build locally
 
 ## Deployment
 
-A **GitHub Pages** workflow is included in [.github/workflows/deploy.yml](.github/workflows/deploy.yml). Automatic deploys on push are currently **switched off**. Uncomment the `push` trigger in that file to deploy automatically on every push to `main`. Production builds use the base path `/brainbridge/` (see `vite.config.js`).
+The site deploys automatically to **GitHub Pages** on every push to `main`, through the workflow in [.github/workflows/deploy.yml](.github/workflows/deploy.yml).
+
+Live demo: https://bppdebeer-ops.github.io/brainbridge/ Production builds use the base path `/brainbridge/` (see `vite.config.js`).
 
 ## Disclaimer
 
