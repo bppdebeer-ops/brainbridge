@@ -1,8 +1,10 @@
 name: Deploy to GitHub Pages
 
+# Automatic deploys are switched OFF for now (site is not public yet).
+# To enable deploy-on-push later, uncomment the `push` block below.
 on:
-  push:
-    branches: [main]
+  # push:
+  #   branches: [main]
   workflow_dispatch:
 
 permissions:
