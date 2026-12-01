@@ -68,7 +68,7 @@ export default function TutorMatching() {
             <ArrowLeft size={16} /> All courses
           </Link>
           <Link to={`/partners?course=${code}`} className="inline-flex items-center gap-1.5 text-sm font-medium text-brand-600 hover:text-brand-800">
-            <Users size={16} /> {partners} students want to study {code} together →
+            <Users size={16} /> Find study partners for {code} →
           </Link>
         </div>
       </PageHeader>
@@ -116,7 +116,7 @@ export default function TutorMatching() {
         {/* Results */}
         <section>
           <p className="mb-4 text-sm text-slate-500">
-            {matches.length} tutor{matches.length !== 1 && 's'} available{filtersActive > 0 && ' for your filters'}
+            {matches.length} example tutor{matches.length !== 1 && 's'} available{filtersActive > 0 && ' for your filters'} · fictional profiles for demo purposes
           </p>
           {matches.length ? (
             <div className="space-y-4">

@@ -54,7 +54,7 @@ export default function StudyPartners() {
 
       <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-          <p className="text-sm text-slate-500">{results.length} student{results.length !== 1 && 's'} looking for a study partner</p>
+          <p className="text-sm text-slate-500">{results.length} example profile{results.length !== 1 && 's'} · fictional students for demo purposes</p>
           {sentRequests.length > 0 && (
             <p className="flex items-center gap-1.5 text-sm font-medium text-emerald-700">
               <HeartHandshake size={16} /> {sentRequests.length} request{sentRequests.length !== 1 && 's'} sent
@@ -70,7 +70,7 @@ export default function StudyPartners() {
           <EmptyState
             icon={UserX}
             title="Nobody here yet"
-            text="Be the first! In the full version you can post your own study-partner request for this course."
+            text="No example profiles for this selection. In the full version you could post your own study-partner request."
             action={<Button variant="secondary" onClick={() => { setParams({}); setStyle(STYLES[0]) }}>Show all students</Button>}
           />
         )}
@@ -78,7 +78,7 @@ export default function StudyPartners() {
         {course && (
           <div className="mt-10 flex flex-col items-center justify-between gap-4 rounded-2xl bg-brand-50 p-6 sm:flex-row">
             <p className="text-sm text-brand-900">
-              <b>Stuck together?</b> Book a tutor who passed {course.code} with an 8 or higher.
+              <b>Stuck together?</b> See tutors who passed {course.code} with an 8.0 or higher.
             </p>
             <Button to={`/courses/${course.code}`} size="sm">See tutors for {course.code}</Button>
           </div>

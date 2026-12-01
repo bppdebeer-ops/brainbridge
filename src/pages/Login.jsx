@@ -56,14 +56,14 @@ export default function Login() {
       <div className="hidden flex-col justify-center lg:flex">
         <Logo />
         <h1 className="mt-6 text-4xl font-extrabold leading-tight">
-          {mode === 'signup' ? 'Join the TU/e study community.' : 'Welcome back!'}
+          {mode === 'signup' ? 'Try Brainbridge.' : 'Welcome back!'}
         </h1>
         <p className="mt-4 max-w-md text-lg text-slate-600">
           Get help from students who aced your course, earn money or credits by tutoring, and find people to study with.
         </p>
         <div className="mt-8 rounded-2xl bg-brand-50 p-5 text-sm text-brand-900">
           <p className="flex items-center gap-2 font-semibold"><Sparkles size={16} /> Prototype note</p>
-          <p className="mt-1">There is no real authentication. Any <b>@student.tue.nl</b> address works, or use the demo account.</p>
+          <p className="mt-1">There is no real account and nothing is sent anywhere. Any <b>@student.tue.nl</b> address works (it is only stored in your own browser), or use the demo account.</p>
         </div>
       </div>
 
@@ -124,7 +124,7 @@ export default function Login() {
 
           {mode === 'signup' && (role === 'tutor' || role === 'both') && (
             <p className="rounded-xl bg-accent-100 p-3 text-xs text-amber-900">
-              As a tutor you can teach courses you passed with an <b>8.0 or higher</b>. We verify grades via your TU/e transcript (Osiris).
+              As a tutor you can teach courses you passed with an <b>8.0 or higher</b>. In the full version, your grade would be checked before you can tutor a course.
             </p>
           )}
 

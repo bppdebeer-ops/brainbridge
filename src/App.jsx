@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
+import DemoBanner from './components/DemoBanner'
 import Landing from './pages/Landing'
 import Login from './pages/Login'
 import CourseSearch from './pages/CourseSearch'
@@ -33,6 +34,7 @@ export default function App() {
     <div className="flex min-h-screen flex-col">
       <ScrollToTop />
       <Navbar />
+      <DemoBanner />
       <main className="flex-1">
         <Routes>
           <Route path="/" element={<Landing />} />

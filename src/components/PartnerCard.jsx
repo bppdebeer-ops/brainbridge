@@ -10,7 +10,7 @@ export default function PartnerCard({ partner, highlightCourse }) {
       <div className="flex items-center gap-3">
         <Avatar initials={partner.initials} color={partner.color} />
         <div className="min-w-0">
-          <h3 className="font-semibold">{partner.name}</h3>
+          <h3 className="flex flex-wrap items-center gap-2 font-semibold">{partner.name} <Badge>Example</Badge></h3>
           <p className="truncate text-sm text-slate-500">{partner.program} · Year {partner.year}</p>
         </div>
       </div>

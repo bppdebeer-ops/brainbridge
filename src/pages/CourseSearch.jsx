@@ -28,7 +28,7 @@ export default function CourseSearch() {
       <PageHeader
         eyebrow="Step 1 · Find your course"
         title="Which course do you need help with?"
-        subtitle="Search by course code or name. Every tutor passed the course at TU/e with an 8.0 or higher."
+        subtitle="Search by course code or name. On Brainbridge, only students who passed a course with an 8.0 or higher can tutor it. The courses and tutors in this demo are examples."
       >
         <div className="relative mt-6 max-w-2xl">
           <Search size={20} className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" />
@@ -75,7 +75,7 @@ export default function CourseSearch() {
           <EmptyState
             icon={SearchX}
             title="No courses found"
-            text="Try another code or name. In the full version you could request a tutor for any TU/e course."
+            text="Try another code or name. This demo only contains a small set of example courses."
             action={<Button variant="secondary" onClick={() => { setQuery(''); setDepartment('All') }}>Clear search</Button>}
           />
         )}

@@ -10,7 +10,10 @@ export default function Footer() {
         <div className="md:col-span-2">
           <Logo light />
           <p className="mt-3 max-w-sm text-sm">
-            Peer tutoring and study partners by students, for students. Launching at TU/e in Eindhoven, in partnership with the university.
+            Peer tutoring and study partners by students, for students. A concept by students in Eindhoven.
+          </p>
+          <p className="mt-3 max-w-sm text-xs text-slate-500">
+            Brainbridge is an independent student initiative and is not affiliated with or endorsed by Eindhoven University of Technology (TU/e).
           </p>
         </div>
         <div>
@@ -24,7 +27,7 @@ export default function Footer() {
         </div>
         <div>
           <h4 className="mb-3 text-sm font-semibold text-white">Prototype</h4>
-          <p className="text-sm">This is a clickable demo with mock data. No real payments or accounts.</p>
+          <p className="text-sm">This is a clickable demo. All people, reviews and bookings are fictional examples. No real payments or accounts.</p>
           <button onClick={resetDemo} className="mt-3 text-sm font-medium text-accent-300 hover:text-accent-400">
             Reset demo data
           </button>

@@ -1,14 +1,14 @@
 // ---------------------------------------------------------------------------
 // Brainbridge – all mock data for the prototype lives in this file.
-// Nothing here is real: names, grades and prices are illustrative only.
+// Nothing here is real: all people, grades, reviews and prices are fictional
+// examples. Course codes/names are examples and may not match the official catalogue.
 // ---------------------------------------------------------------------------
 
 export const PRICING = {
   serviceFee: 0.75, // per booking, keeps the platform running
-  subsidyPerHour: 2.5, // TU/e subsidy for first-year students (pilot)
+  subsidyPerHour: 2.5, // PROPOSED first-year discount (only if a university partner joins)
   tutorPayoutPerHour: 14, // what a tutor earns per hour taught
   creditsPerHour: 1, // 1 hour taught = 1 tutoring credit = 1 hour of help
-  commercialRange: '€35–€50', // typical commercial tutoring price per hour
 }
 
 export const DEPARTMENTS = [
@@ -22,21 +22,21 @@ export const DEPARTMENTS = [
 ]
 
 export const COURSES = [
-  { code: '2WBB0', name: 'Calculus', department: 'Mathematics & Computer Science', ects: 5, quarter: 'Q1', level: 'Year 1', difficulty: 'Hard', students: 1840 },
-  { code: '2DBI00', name: 'Linear Algebra and Applications', department: 'Mathematics & Computer Science', ects: 5, quarter: 'Q2', level: 'Year 1', difficulty: 'Hard', students: 1320 },
-  { code: '2IP90', name: 'Programming', department: 'Mathematics & Computer Science', ects: 5, quarter: 'Q1', level: 'Year 1', difficulty: 'Medium', students: 640 },
-  { code: '2IT80', name: 'Discrete Structures', department: 'Mathematics & Computer Science', ects: 5, quarter: 'Q2', level: 'Year 1', difficulty: 'Hard', students: 410 },
-  { code: '2IL50', name: 'Data Structures', department: 'Mathematics & Computer Science', ects: 5, quarter: 'Q3', level: 'Year 1', difficulty: 'Medium', students: 380 },
-  { code: '2DD60', name: 'Statistics for Engineers', department: 'Mathematics & Computer Science', ects: 5, quarter: 'Q3', level: 'Year 2', difficulty: 'Medium', students: 960 },
-  { code: '5EIA0', name: 'Electronic Circuits 1', department: 'Electrical Engineering', ects: 5, quarter: 'Q2', level: 'Year 1', difficulty: 'Hard', students: 290 },
-  { code: '5ESA0', name: 'Signals and Systems', department: 'Electrical Engineering', ects: 5, quarter: 'Q3', level: 'Year 2', difficulty: 'Hard', students: 270 },
-  { code: '4WBB0', name: 'Mechanics and Dynamics', department: 'Mechanical Engineering', ects: 5, quarter: 'Q1', level: 'Year 1', difficulty: 'Hard', students: 520 },
-  { code: '4EB00', name: 'Thermodynamics', department: 'Mechanical Engineering', ects: 5, quarter: 'Q2', level: 'Year 1', difficulty: 'Medium', students: 480 },
-  { code: '3NAB0', name: 'Applied Physical Sciences', department: 'Applied Physics & Science Education', ects: 5, quarter: 'Q1', level: 'Year 1', difficulty: 'Medium', students: 1100 },
-  { code: '1ZV20', name: 'Supply Chain Management', department: 'Industrial Engineering & Innovation Sciences', ects: 5, quarter: 'Q3', level: 'Year 2', difficulty: 'Easy', students: 350 },
-  { code: '0HV10', name: 'Introduction to Psychology & Technology', department: 'Industrial Engineering & Innovation Sciences', ects: 5, quarter: 'Q1', level: 'Year 1', difficulty: 'Easy', students: 300 },
-  { code: '7XB00', name: 'Building Physics', department: 'Built Environment', ects: 5, quarter: 'Q2', level: 'Year 2', difficulty: 'Medium', students: 310 },
-  { code: '6BER00', name: 'Organic Chemistry', department: 'Chemical Engineering & Chemistry', ects: 5, quarter: 'Q2', level: 'Year 1', difficulty: 'Hard', students: 260 },
+  { code: '2WBB0', name: 'Calculus', department: 'Mathematics & Computer Science', ects: 5, quarter: 'Q1', level: 'Year 1' },
+  { code: '2DBI00', name: 'Linear Algebra and Applications', department: 'Mathematics & Computer Science', ects: 5, quarter: 'Q2', level: 'Year 1' },
+  { code: '2IP90', name: 'Programming', department: 'Mathematics & Computer Science', ects: 5, quarter: 'Q1', level: 'Year 1' },
+  { code: '2IT80', name: 'Discrete Structures', department: 'Mathematics & Computer Science', ects: 5, quarter: 'Q2', level: 'Year 1' },
+  { code: '2IL50', name: 'Data Structures', department: 'Mathematics & Computer Science', ects: 5, quarter: 'Q3', level: 'Year 1' },
+  { code: '2DD60', name: 'Statistics for Engineers', department: 'Mathematics & Computer Science', ects: 5, quarter: 'Q3', level: 'Year 2' },
+  { code: '5EIA0', name: 'Electronic Circuits 1', department: 'Electrical Engineering', ects: 5, quarter: 'Q2', level: 'Year 1' },
+  { code: '5ESA0', name: 'Signals and Systems', department: 'Electrical Engineering', ects: 5, quarter: 'Q3', level: 'Year 2' },
+  { code: '4WBB0', name: 'Mechanics and Dynamics', department: 'Mechanical Engineering', ects: 5, quarter: 'Q1', level: 'Year 1' },
+  { code: '4EB00', name: 'Thermodynamics', department: 'Mechanical Engineering', ects: 5, quarter: 'Q2', level: 'Year 1' },
+  { code: '3NAB0', name: 'Applied Physical Sciences', department: 'Applied Physics & Science Education', ects: 5, quarter: 'Q1', level: 'Year 1' },
+  { code: '1ZV20', name: 'Supply Chain Management', department: 'Industrial Engineering & Innovation Sciences', ects: 5, quarter: 'Q3', level: 'Year 2' },
+  { code: '0HV10', name: 'Introduction to Psychology & Technology', department: 'Industrial Engineering & Innovation Sciences', ects: 5, quarter: 'Q1', level: 'Year 1' },
+  { code: '7XB00', name: 'Building Physics', department: 'Built Environment', ects: 5, quarter: 'Q2', level: 'Year 2' },
+  { code: '6BER00', name: 'Organic Chemistry', department: 'Chemical Engineering & Chemistry', ects: 5, quarter: 'Q2', level: 'Year 1' },
 ]
 
 export const STUDY_ROOMS = [
@@ -215,12 +215,6 @@ export const TUTOR_HISTORY = [
 export const DEMO_TUTOR_COURSES = [
   { code: '2WBB0', grade: 8.5 },
   { code: '2DD60', grade: 8.0 },
-]
-
-export const TESTIMONIALS = [
-  { quote: 'I went from a 4.8 to a 7.2 on Calculus after five sessions. And it cost me less than one commercial lesson.', name: 'Bas, BSc Mechanical Engineering' },
-  { quote: 'Tutoring on Brainbridge pays better than my supermarket job and I keep my own maths sharp.', name: 'Anouk, BSc Applied Mathematics' },
-  { quote: 'I found my study group through Brainbridge. We still meet every Thursday in Atlas.', name: 'Rahul, BSc Data Science' },
 ]
 
 // ---- helpers --------------------------------------------------------------

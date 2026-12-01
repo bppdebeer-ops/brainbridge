@@ -130,7 +130,7 @@ export default function BookSession() {
                 {/* Location */}
                 <section className="card p-5 sm:p-6">
                   <h2 className="flex items-center gap-2 text-lg font-semibold"><MapPin size={20} className="text-brand-600" /> Choose a location</h2>
-                  <p className="mt-1 text-sm text-slate-500">Study rooms are provided for free by TU/e, our institutional partner.</p>
+                  <p className="mt-1 text-sm text-slate-500">Meet online or in a study room on campus. The rooms below are examples.</p>
                   <div className="mt-5 grid gap-3 sm:grid-cols-2">
                     {STUDY_ROOMS.map((r) => (
                       <button
@@ -164,7 +164,7 @@ export default function BookSession() {
                   <label className="mt-4 flex cursor-pointer items-start gap-3 rounded-xl bg-accent-100/60 p-3 text-sm">
                     <input type="checkbox" className="mt-0.5 h-4 w-4 accent-brand-600" checked={subsidy} onChange={(e) => setSubsidy(e.target.checked)} />
                     <span>
-                      <b>I'm a first-year student.</b> Apply the TU/e subsidy (−{euro(2.5)} per hour, pilot programme).
+                      <b>I'm a first-year student.</b> Apply a first-year discount (−{euro(2.5)} per hour). This is a <i>proposed</i> idea, only possible if a university partner joins.
                     </span>
                   </label>
                 </section>
@@ -248,7 +248,7 @@ export default function BookSession() {
               </dl>
               <dl className="mt-4 space-y-2 border-t border-slate-100 pt-4 text-sm">
                 <Row label={`${euro(tutor.rate)} × ${duration} h`} value={euro(price.base)} />
-                {subsidy && <Row label="TU/e subsidy" value={<span className="text-emerald-600">−{euro(price.discount)}</span>} />}
+                {subsidy && <Row label="First-year discount" value={<span className="text-emerald-600">−{euro(price.discount)}</span>} />}
                 <Row label="Service fee" value={euro(price.fee)} />
                 <div className="flex justify-between border-t border-slate-100 pt-3 text-base font-bold">
                   <span>Total</span>
@@ -295,16 +295,16 @@ function Confirmation({ tutor, course, slot, duration, room, price, credits }) {
       <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-emerald-100 text-emerald-600">
         <CheckCircle2 size={36} />
       </div>
-      <h2 className="mt-5 text-2xl font-extrabold">You're booked!</h2>
+      <h2 className="mt-5 text-2xl font-extrabold">Demo booking confirmed!</h2>
       <p className="mt-2 text-slate-600">
-        {tutor.name.split(' ')[0]} has been notified and will see you {room.id === 'online' ? 'online' : `in ${room.name}`}.
+        In the real app, {tutor.name.split(' ')[0]} would now be notified. This is a demo, so nobody was contacted and nothing was paid.
       </p>
       <div className="mt-6 space-y-2 rounded-2xl bg-slate-50 p-5 text-left text-sm">
         <Row label="Course" value={`${course.code} ${course.name}`} />
         <Row label="Tutor" value={tutor.name} />
         <Row label="When" value={`${formatDate(slot.date)}, ${slot.time}–${endTime(slot.time, duration)}`} />
         <Row label="Where" value={room.name} />
-        <Row label="Paid" value={price !== null ? euro(price) : <Badge color="green">{credits} credits</Badge>} />
+        <Row label="Paid (demo)" value={price !== null ? euro(price) : <Badge color="green">{credits} credits</Badge>} />
       </div>
       <p className="mt-4 text-xs text-slate-400">A confirmation e-mail and calendar invite would be sent in the real app.</p>
       <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">

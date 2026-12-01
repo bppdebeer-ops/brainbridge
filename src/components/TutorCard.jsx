@@ -13,6 +13,7 @@ export default function TutorCard({ tutor, courseCode, slots }) {
           <div className="flex flex-wrap items-center gap-2">
             <h3 className="text-lg font-semibold">{tutor.name}</h3>
             {tutor.rating >= 4.9 && <Badge color="amber">Top tutor</Badge>}
+            <Badge>Example profile</Badge>
           </div>
           <p className="text-sm text-slate-500">{tutor.program} · Year {tutor.year}</p>
 

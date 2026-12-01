@@ -2,18 +2,18 @@
 
 **Peer tutoring and study partners for university students. Launch market: TU/e, Eindhoven.**
 
-Brainbridge matches students who need help with a course to fellow students who passed that course with a high grade (8.0 or higher). Learners pay a small fee per session, far below commercial tutoring prices. Tutors earn an hourly fee, or can choose tutoring credits to spend on help with their own courses. Students can also find study partners for the same course. TU/e is an institutional partner that provides study rooms and subsidises sessions for first-year students.
+Brainbridge matches students who need help with a course to fellow students who passed that course with a high grade (8.0 or higher). Learners pay a small fee per session. Tutors earn an hourly fee, or can choose tutoring credits to spend on help with their own courses. Students can also find study partners for the same course. In the future, a collaboration with the university (e.g. study rooms or subsidised sessions for first-year students) could be explored. No such partnership exists today.
 
 **Goal:** better grades and well-being, less loneliness through studying together, and better study progression for the university.
 
-> This repository contains a **clickable prototype** made for a university assignment pitch. It has no backend, no real authentication and no real payments. All data is mock data. The demo state (bookings, ratings, requests) is stored in your browser's `localStorage`, and you can reset it with "Reset demo data" in the footer.
+> This repository contains a **clickable prototype** made for a university assignment pitch. It has no backend, no real authentication and no real payments. **All tutors, students, reviews, prices and bookings are fictional examples**, and the site says so in a banner on every page. The demo state (bookings, ratings, requests) is stored in your browser's `localStorage`, and you can reset it with "Reset demo data" in the footer.
 
 ## Demo flow (about 3 minutes)
 
 1. **Landing page.** Read what Brainbridge is, how it works and who benefits. Search for "calculus".
 2. **Course search.** Filter by department, or search by code or name (e.g. `2WBB0`, `2IP90`).
 3. **Tutor matching.** See each tutor's grade, rating, price and availability. Filter by day or time of day and change the sort order.
-4. **Book a session.** Choose a time slot, duration and location (online or a TU/e study room), optionally apply the first-year subsidy, then pay with mock iDEAL, card or *tutoring credits*.
+4. **Book a session.** Choose a time slot, duration and location (online or an example campus study room), optionally apply the proposed first-year discount, then pay with mock iDEAL, card or *tutoring credits*.
 5. **Log in.** You are asked to log in when booking. Click *Continue as demo student*, or sign up with any `@student.tue.nl` address and choose the role learner, tutor or both.
 6. **Dashboard.**
    - *As learner:* upcoming sessions (you can cancel) and past sessions with a star-rating and feedback form.
@@ -67,4 +67,4 @@ The site deploys automatically to **GitHub Pages** on every push to `main`, thro
 
 ## Disclaimer
 
-All names, grades, reviews and figures are fictional and for illustration only. Course codes are TU/e-style examples. Brainbridge is a student project and is not affiliated with or endorsed by TU/e.
+All names, grades, reviews, prices and figures are fictional and for illustration only. Course codes and names are examples and may not match the official course catalogue. Brainbridge is an independent student project and is not affiliated with or endorsed by Eindhoven University of Technology (TU/e).

@@ -32,7 +32,7 @@ export default function Dashboard() {
         <div>
           <p className="text-sm font-semibold text-brand-600">Dashboard</p>
           <h1 className="mt-1 text-2xl font-extrabold sm:text-3xl">Hi {user.name.split(' ')[0]} 👋</h1>
-          <p className="mt-1 text-slate-600">{user.program}</p>
+          <p className="mt-1 text-slate-600">{user.program} · <span className="text-slate-400">sessions, earnings and ratings below are demo data</span></p>
         </div>
         {isLearner && isTutor && (
           <div className="grid grid-cols-2 rounded-xl bg-slate-200/70 p-1 text-sm font-semibold">
@@ -80,7 +80,7 @@ function LearnerView() {
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
         <Stat icon={CalendarClock} label="Upcoming sessions" value={upcoming.length} />
         <Stat icon={Clock} label="Hours of tutoring" value={hours} color="text-emerald-600 bg-emerald-50" />
-        <Stat icon={Wallet} label="Total spent" value={euro(spent)} sub={`vs ≈ ${euro(hours * 42.5)} commercially`} color="text-accent-600 bg-accent-100" />
+        <Stat icon={Wallet} label="Total spent" value={euro(spent)} sub="Demo data" color="text-accent-600 bg-accent-100" />
         {isTutor
           ? <Stat icon={Coins} label="Tutoring credits" value={credits} sub="1 credit = 1 hour of help" color="text-violet-600 bg-violet-50" />
           : <Stat icon={Star} label="Sessions to rate" value={toRate} color="text-rose-600 bg-rose-50" />}
@@ -145,14 +145,14 @@ function LearnerView() {
           <Button to="/partners" size="sm" variant="secondary">Browse</Button>
         </div>
         <div className="card flex items-center gap-4 p-5">
-          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600"><TrendingUp size={22} /></div>
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600"><Search size={22} /></div>
           <div className="flex-1">
-            <p className="font-semibold">Your progress</p>
-            <p className="text-sm text-slate-500">Learners with 3+ sessions improved their grade by 1.4 points on average.*</p>
+            <p className="font-semibold">Need help with another course?</p>
+            <p className="text-sm text-slate-500">Find a tutor who passed it with an 8.0 or higher.</p>
           </div>
+          <Button to="/courses" size="sm" variant="secondary">Search</Button>
         </div>
       </section>
-      <p className="text-xs text-slate-400">* Illustrative figure for this prototype.</p>
     </div>
   )
 }
@@ -255,7 +255,7 @@ function TutorView() {
             </div>
           ))}
           <div className="flex items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 p-4 text-center text-sm text-slate-500">
-            + Add a course (grade ≥ 8.0, verified via Osiris)
+            + Add a course (grade ≥ 8.0 required)
           </div>
         </div>
       </section>
